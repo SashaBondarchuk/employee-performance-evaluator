@@ -4,9 +4,11 @@ namespace Employee.Performance.Evaluator.Application.Abstractions.Repositories;
 
 public interface IEmployeeRepository : IRepository<EmployeeEntity>
 {
-    Task<EmployeeEntity?> GetByIdWithDetailsAsync(int id);
+    Task<EmployeeEntity?> GetByIdWithDetailsAsync(int id, CancellationToken cancellationToken);
 
-    Task<IEnumerable<EmployeeEntity>> GetAllWithDetailsAsync();
+    Task<IEnumerable<EmployeeEntity>> GetAllWithDetailsAsync(CancellationToken cancellationToken);
 
-    Task<EmployeeEntity?> GetByUserIdWithDetailsAsync(int userId);
+    Task<EmployeeEntity?> GetByUserIdWithDetailsAsync(int userId, CancellationToken cancellationToken);
+
+    Task<EmployeeEntity?> GetByUserIdAsync(int userId, CancellationToken cancellationToken);
 }

@@ -4,36 +4,33 @@ namespace Employee.Performance.Evaluator.Core.Enums;
 
 public enum UserPermission
 {
-    [Display(Name = "assign_roles")]
-    AssignRoles = 1,
+    [Display(Name = "base")]
+    Base = 1,
 
-    [Display(Name = "edit_employee")]
-    EditEmployee = 2,
+    [Display(Name = "manage_roles")]
+    ManageRoles = 2,
 
-    [Display(Name = "manage_kpi")]
-    ManageKPI = 3,
+    [Display(Name = "manage_kpis")]
+    ManageKpis = 3,
 
-    [Display(Name = "create_teams")]
-    CreateTeams = 4,
+    [Display(Name = "manage_employees")]
+    ManageEmployees = 4,
 
-    [Display(Name = "view_reports")]
-    ViewReports = 5,
+    [Display(Name = "manage_teams")]
+    ManageTeams = 5,
+
+    [Display(Name = "manage_evaluations")]
+    ManageEvaluations = 6,
 
     [Display(Name = "create_recommendations")]
-    CreateRecommendations = 6,
+    CreateRecommendations = 7,
 
-    [Display(Name = "evaluate_employees")]
-    EvaluateEmployees = 7,
+    [Display(Name = "view_all_evaluations")]
+    ViewAllEvaluations = 8,
 
-    [Display(Name = "comment_evaluation")]
-    CommentEvaluation = 8,
+    [Display(Name = "view_team_evaluations")]
+    ViewTeamEvaluations = 9,
 
-    [Display(Name = "view_own_reports")]
-    ViewOwnReports = 9,
-
-    [Display(Name = "download_reports")]
-    DownloadReports = 10,
-
-    [Display(Name = "peer_evaluation")]
-    PeerEvaluation = 11
+    [Display(Name = "evaluate_team_members")]
+    EvaluateTeamMembers = 10
 }
